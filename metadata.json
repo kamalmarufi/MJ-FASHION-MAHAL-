@@ -1,0 +1,6 @@
+{
+  "name": "MJ FASHION MAHAL",
+  "description": "Premium luxury fashion shopping experience featuring curated elegant catalog, personalized AI outfit suggestions, interactive reels and visual discovery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
